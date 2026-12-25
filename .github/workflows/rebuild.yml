@@ -1,0 +1,22 @@
+name: Build the store
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['*.zip', products.json, policies.json, ingredients.json, 'tools/*.py', .github/workflows/rebuild.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack any uploaded zip, then remove it
+        run: for z in *.zip; do [ -e "$z" ] && unzip -qo "$z" -x '.github/*' && rm "$z"; done; true
+      - run: python3 tools/build.py && python3 tools/build_agent.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf tools/__pycache__
+          git add -A
+          git diff --cached --quiet || (git commit -m "Build the store" && git push)
