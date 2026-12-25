@@ -1,0 +1,99 @@
+{
+ "_notice": "Talla is a fictional brand made for demonstration. No real orders, deliveries or refunds.",
+ "currency": "AED",
+ "vat": { "rate_percent": 5, "included_in_prices": true },
+ "delivery": {
+  "free_delivery_threshold_aed": 200,
+  "threshold_rule_en": "Standard delivery is free when the order total after discounts is AED 200 or more.",
+  "threshold_rule_ar": "التوصيل العادي مجاني عندما يكون مجموع الطلب بعد الخصم 200 درهم أو أكثر.",
+  "order_cutoff_time": "14:00",
+  "cutoff_rule_en": "Orders placed before 2 pm UAE time are packed the same day. Later orders are packed the next delivery day.",
+  "cutoff_rule_ar": "تجهز الطلبات قبل الساعة 2 ظهرا بتوقيت الإمارات في اليوم نفسه. والطلبات اللاحقة في يوم التوصيل التالي.",
+  "delivery_days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"],
+  "no_delivery_days": ["sunday"],
+  "delivery_hours": "10:00 to 21:00",
+  "emirates": [
+   { "id": "dubai", "name_en": "Dubai", "name_ar": "دبي", "fee_aed": 15, "min_days": 1, "max_days": 1 },
+   { "id": "sharjah", "name_en": "Sharjah", "name_ar": "الشارقة", "fee_aed": 15, "min_days": 1, "max_days": 1 },
+   { "id": "ajman", "name_en": "Ajman", "name_ar": "عجمان", "fee_aed": 15, "min_days": 1, "max_days": 2 },
+   { "id": "abu-dhabi", "name_en": "Abu Dhabi", "name_ar": "أبوظبي", "fee_aed": 20, "min_days": 1, "max_days": 2 },
+   { "id": "umm-al-quwain", "name_en": "Umm Al Quwain", "name_ar": "أم القيوين", "fee_aed": 25, "min_days": 2, "max_days": 2 },
+   { "id": "ras-al-khaimah", "name_en": "Ras Al Khaimah", "name_ar": "رأس الخيمة", "fee_aed": 25, "min_days": 2, "max_days": 3 },
+   { "id": "fujairah", "name_en": "Fujairah", "name_ar": "الفجيرة", "fee_aed": 25, "min_days": 2, "max_days": 3 }
+  ],
+  "same_day": {
+   "emirates": ["dubai"], "fee_aed": 35, "order_before": "12:00", "arrives_by": "21:00",
+   "rule_en": "Dubai only. Order before 12 noon, Monday to Saturday, and it arrives by 9 pm. The free delivery threshold does not apply.",
+   "rule_ar": "دبي فقط. اطلبي قبل الساعة 12 ظهرا من الاثنين إلى السبت ليصل قبل 9 مساء. لا يشمله التوصيل المجاني."
+  },
+  "failed_attempts": 2,
+  "failed_rule_en": "We try twice. After the second missed delivery the order comes back to us and is refunded, minus the delivery fee.",
+  "failed_rule_ar": "نحاول التوصيل مرتين. بعد المحاولة الثانية يعود الطلب إلينا ويسترد المبلغ بعد خصم رسوم التوصيل.",
+  "international": "no"
+ },
+ "gift_wrap": { "fee_aed": 20, "per": "order", "note_max_characters": 160 },
+ "payment": {
+  "methods": [
+   { "id": "card", "name_en": "Card (demo)", "name_ar": "بطاقة (تجريبي)", "fee_aed": 0 },
+   { "id": "wallet", "name_en": "Phone wallet (demo)", "name_ar": "محفظة الهاتف (تجريبي)", "fee_aed": 0 },
+   { "id": "cod", "name_en": "Cash on delivery", "name_ar": "الدفع عند الاستلام", "fee_aed": 10, "max_order_aed": 1000 }
+  ],
+  "rule_en": "This demo never asks for card details. Payment is simulated.",
+  "rule_ar": "لا يطلب هذا المتجر التجريبي بيانات البطاقة. الدفع محاكاة فقط."
+ },
+ "returns": {
+  "window_days": 14,
+  "window_starts": "delivery_date",
+  "condition_en": "Unopened, with the seal intact, in the original box.",
+  "condition_ar": "غير مفتوح والختم سليم وفي العلبة الأصلية.",
+  "pickup_fee_aed": 15,
+  "pickup_fee_rule_en": "AED 15 is taken from the refund for pickup. Pickup is free for faulty, damaged or wrong items and for skin reactions.",
+  "pickup_fee_rule_ar": "تخصم 15 درهما من المبلغ المسترد مقابل الاستلام. الاستلام مجاني للمنتجات المعيبة أو التالفة أو الخاطئة ولحالات التحسس.",
+  "refund_time_business_days": { "min": 5, "max": 7 },
+  "refund_time_starts_en": "Counted from the day the return reaches us and passes the check.",
+  "refund_time_starts_ar": "تحسب من يوم وصول المرتجع إلينا واجتيازه الفحص.",
+  "refund_method_en": "Card and wallet orders are refunded the way they were paid. Cash orders are refunded by bank transfer or store credit.",
+  "refund_method_ar": "تسترد طلبات البطاقة والمحفظة بطريقة الدفع نفسها. وتسترد الطلبات النقدية بتحويل بنكي أو رصيد في المتجر.",
+  "delivery_fee_refunded": "Only when the whole order was faulty, damaged or wrong.",
+  "exchanges_en": "We do not swap items. Return the first one and place a new order.",
+  "exchanges_ar": "لا نستبدل المنتجات. أرجعي الأول واطلبي من جديد.",
+  "exceptions": [
+   { "id": "hygiene", "en": "Lip and eye makeup, concealer, blush, bronzer, highlighter, perfume oil and brushes cannot be returned.", "ar": "لا يمكن إرجاع مكياج الشفاه والعيون والكونسيلر والبلاشر والبرونزر والهايلايتر والعطر الزيتي والفرش." },
+   { "id": "opened", "en": "Opened or used products cannot be returned.", "ar": "لا يمكن إرجاع المنتجات المفتوحة أو المستخدمة." },
+   { "id": "sale", "en": "Sale items follow the same rules as full-price items.", "ar": "تنطبق على منتجات التخفيض القواعد نفسها." },
+   { "id": "faulty", "en": "Faulty, damaged or wrong items can always be returned, even if the product is marked non-returnable. Tell us within 7 days of delivery.", "ar": "يمكن دائما إرجاع المنتج المعيب أو التالف أو الخاطئ حتى لو كان غير قابل للإرجاع. أبلغينا خلال 7 أيام من التسليم." },
+   { "id": "reaction", "en": "If a product causes a skin reaction, stop using it and contact us within 30 days of delivery. We refund one opened unit of that product.", "ar": "إذا سبب المنتج تحسسا، توقفي عن استخدامه وتواصلي معنا خلال 30 يوما من التسليم. نعيد ثمن عبوة واحدة مفتوحة من هذا المنتج." }
+  ]
+ },
+ "cancellation": {
+  "allowed_until": "packed",
+  "rule_en": "Cancel free of charge until the order is packed. After that, refuse the delivery or start a return.",
+  "rule_ar": "يمكن الإلغاء مجانا حتى تجهيز الطلب. بعد ذلك يمكنك رفض الاستلام أو بدء إرجاع."
+ },
+ "warranty": {
+  "default_months": 6, "tools_months": 12, "starts": "delivery_date",
+  "covers_en": ["Pumps, droppers, caps or compacts that fail", "Formulas that split, dry out or spoil before their use-by period", "Brushes that shed heavily or come loose"],
+  "covers_ar": ["تعطل المضخات أو القطارات أو الأغطية أو العلب", "انفصال التركيبة أو جفافها أو فسادها قبل انتهاء مدة استخدامها", "تساقط شعيرات الفرش بكثرة أو انفصال أجزائها"],
+  "excludes_en": ["Drops and breakage after delivery", "Products left in heat above 30°C, such as a parked car", "Use after the period-after-opening has ended", "Changing your mind about a shade"],
+  "excludes_ar": ["السقوط والكسر بعد التسليم", "المنتجات المتروكة في حرارة تتجاوز 30 درجة مئوية مثل السيارة المتوقفة", "الاستخدام بعد انتهاء المدة المحددة بعد الفتح", "تغيير الرأي بشأن الدرجة"],
+  "remedy_en": "We replace the item. If it is sold out, we refund the price you paid.",
+  "remedy_ar": "نستبدل المنتج. وإذا نفد نعيد المبلغ الذي دفعته."
+ },
+ "discount_codes": [
+  { "code": "AHLAN10", "type": "percent", "value": 10, "min_order_aed": 150, "excludes_sale_items": true, "expires": null, "text_en": "10% off full-price items when you spend AED 150 or more.", "text_ar": "خصم 10% على المنتجات غير المخفضة عند الشراء بقيمة 150 درهما أو أكثر." },
+  { "code": "GLOW30", "type": "fixed", "value": 30, "min_order_aed": 250, "excludes_sale_items": false, "expires": null, "text_en": "AED 30 off orders of AED 250 or more.", "text_ar": "خصم 30 درهما على الطلبات بقيمة 250 درهما أو أكثر." },
+  { "code": "SHIPFREE", "type": "free_delivery", "value": 0, "min_order_aed": 100, "excludes_sale_items": false, "expires": null, "text_en": "Free standard delivery on orders of AED 100 or more.", "text_ar": "توصيل عادي مجاني على الطلبات بقيمة 100 درهم أو أكثر." },
+  { "code": "SUMMER15", "type": "percent", "value": 15, "min_order_aed": 0, "excludes_sale_items": false, "expires": "2026-09-30", "text_en": "15% off everything. Expired on 30 September 2026.", "text_ar": "خصم 15% على كل شيء. انتهى في 30 سبتمبر 2026." }
+ ],
+ "discount_rules_en": "One code per order. Codes do not apply to delivery, gift wrap or the cash fee.",
+ "discount_rules_ar": "رمز واحد لكل طلب. لا تشمل الرموز التوصيل أو تغليف الهدايا أو رسوم الدفع النقدي.",
+ "support": {
+  "timezone": "Asia/Dubai",
+  "chat": { "monday": ["09:00", "21:00"], "tuesday": ["09:00", "21:00"], "wednesday": ["09:00", "21:00"], "thursday": ["09:00", "21:00"], "friday": ["14:00", "21:00"], "saturday": ["10:00", "21:00"], "sunday": ["10:00", "18:00"] },
+  "phone": { "monday": ["10:00", "18:00"], "tuesday": ["10:00", "18:00"], "wednesday": ["10:00", "18:00"], "thursday": ["10:00", "18:00"], "friday": ["14:00", "18:00"], "saturday": null, "sunday": null },
+  "email": "hello@talla.example",
+  "email_reply_time_hours": 24,
+  "languages": ["English", "Arabic"],
+  "note": "Demo contact details. The email address does not exist."
+ }
+}

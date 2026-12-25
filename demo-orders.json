@@ -1,0 +1,11 @@
+{
+ "_notice": "Sample orders for testing order tracking. Names are invented. days_ago counts back from today, so the dates always look recent.",
+ "orders": [
+  { "id": "TL-900101", "phone": "0500000001", "name": "Mariam S.", "emirate": "dubai", "status": "out_for_delivery", "days_ago": 1, "payment": "card", "items": [ { "sku": "TL-201-W25", "qty": 1 }, { "sku": "TL-401-BLACK", "qty": 1 } ] },
+  { "id": "TL-900102", "phone": "0500000002", "name": "Omar K.", "emirate": "abu-dhabi", "status": "shipped", "days_ago": 1, "payment": "card", "items": [ { "sku": "TL-501-50ML", "qty": 1 } ] },
+  { "id": "TL-900103", "phone": "0500000003", "name": "Aisha R.", "emirate": "sharjah", "status": "delivered", "days_ago": 5, "payment": "wallet", "items": [ { "sku": "TL-103", "qty": 1 }, { "sku": "TL-107-50ML", "qty": 1 }, { "sku": "TL-301-RUMMAN", "qty": 1 } ] },
+  { "id": "TL-900104", "phone": "0500000004", "name": "Priya N.", "emirate": "ras-al-khaimah", "status": "placed", "days_ago": 0, "payment": "cod", "items": [ { "sku": "TL-108", "qty": 2 } ] },
+  { "id": "TL-900105", "phone": "0500000005", "name": "Hana L.", "emirate": "ajman", "status": "cancelled", "days_ago": 3, "payment": "card", "items": [ { "sku": "TL-404-LIWA", "qty": 1 } ] },
+  { "id": "TL-900106", "phone": "0500000006", "name": "Sara B.", "emirate": "dubai", "status": "delivered", "days_ago": 24, "payment": "cod", "items": [ { "sku": "TL-504", "qty": 1 } ] }
+ ]
+}

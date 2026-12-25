@@ -1,0 +1,2239 @@
+{
+ "_notice": "Talla is a fictional brand made for demonstration. Products, formulas, percentages and claims are sample data and have not been assessed for safety. Do not use this as medical advice.",
+ "_notice_ar": "طلة علامة تجارية خيالية لأغراض العرض. المنتجات والتركيبات والنسب والادعاءات بيانات نموذجية لم تخضع لتقييم سلامة. لا تستخدم كنصيحة طبية.",
+ "_sources": [
+  {
+   "topic": "Retinol limits and vitamin A label wording",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/996/oj"
+  },
+  {
+   "topic": "Salicylic acid and children under 3",
+   "url": "https://echa.europa.eu/cosmetics-preservatives"
+  },
+  {
+   "topic": "Skin care in pregnancy",
+   "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+  }
+ ],
+ "ingredients": [
+  {
+   "inci": "Aqua",
+   "name_en": "Water",
+   "name_ar": "ماء",
+   "role_en": "Base or solvent",
+   "role_ar": "أساس أو مذيب",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-103",
+    "TL-104",
+    "TL-105",
+    "TL-106",
+    "TL-107",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-202",
+    "TL-207",
+    "TL-208",
+    "TL-401",
+    "TL-403",
+    "TL-405",
+    "TL-406",
+    "TL-501",
+    "TL-502",
+    "TL-503",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Glycerin",
+   "name_en": "Glycerin",
+   "name_ar": "غليسرين",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-103",
+    "TL-104",
+    "TL-105",
+    "TL-107",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-202",
+    "TL-207",
+    "TL-208",
+    "TL-401",
+    "TL-405",
+    "TL-406",
+    "TL-503",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Propanediol",
+   "name_en": "Propanediol",
+   "name_ar": "بروبانيديول",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-107",
+    "TL-109",
+    "TL-207"
+   ]
+  },
+  {
+   "inci": "Butylene Glycol",
+   "name_en": "Butylene glycol",
+   "name_ar": "بوتيلين غليكول",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-106",
+    "TL-110",
+    "TL-201",
+    "TL-202",
+    "TL-401",
+    "TL-403",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "Pentylene Glycol",
+   "name_en": "Pentylene glycol",
+   "name_ar": "بنتيلين غليكول",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-104"
+   ]
+  },
+  {
+   "inci": "Dipropylene Glycol",
+   "name_en": "Dipropylene glycol",
+   "name_ar": "ثنائي بروبيلين غليكول",
+   "role_en": "Base or solvent",
+   "role_ar": "أساس أو مذيب",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-106"
+   ]
+  },
+  {
+   "inci": "Betaine",
+   "name_en": "Betaine",
+   "name_ar": "بيتايين",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-107"
+   ]
+  },
+  {
+   "inci": "Trehalose",
+   "name_en": "Trehalose",
+   "name_ar": "تريهالوز",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-107"
+   ]
+  },
+  {
+   "inci": "Sodium PCA",
+   "name_en": "Sodium PCA",
+   "name_ar": "صوديوم PCA",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Urea",
+   "name_en": "Urea",
+   "name_ar": "يوريا",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "Softens dry, rough skin. Can sting on cracked or broken skin.",
+   "note_ar": "تلين البشرة الجافة والخشنة. قد تسبب لسعة على البشرة المتشققة أو المجروحة.",
+   "used_in": [
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Sodium Hyaluronate",
+   "name_en": "Hyaluronic acid (salt form)",
+   "name_ar": "حمض الهيالورونيك (ملح)",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-104",
+    "TL-107",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Hydrolyzed Hyaluronic Acid",
+   "name_en": "Small-size hyaluronic acid",
+   "name_ar": "حمض هيالورونيك صغير الجزيئات",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-107"
+   ]
+  },
+  {
+   "inci": "Panthenol",
+   "name_en": "Provitamin B5",
+   "name_ar": "بروفيتامين ب5",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-103",
+    "TL-104",
+    "TL-106",
+    "TL-108",
+    "TL-110",
+    "TL-207",
+    "TL-208",
+    "TL-401",
+    "TL-406",
+    "TL-503",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Allantoin",
+   "name_en": "Allantoin",
+   "name_ar": "ألانتوين",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-104",
+    "TL-106",
+    "TL-108",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Bisabolol",
+   "name_en": "Bisabolol",
+   "name_ar": "بيسابولول",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102",
+    "TL-105"
+   ]
+  },
+  {
+   "inci": "Centella Asiatica Extract",
+   "name_en": "Centella (cica) extract",
+   "name_ar": "خلاصة السنتيلا",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-104"
+   ]
+  },
+  {
+   "inci": "Avena Sativa Kernel Extract",
+   "name_en": "Oat kernel extract",
+   "name_ar": "خلاصة حبوب الشوفان",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [
+    "gluten"
+   ],
+   "note_en": "Oat is naturally low in gluten but can carry traces. Ask a doctor first if you have coeliac disease or an oat allergy.",
+   "note_ar": "الشوفان قليل الغلوتين طبيعيا لكنه قد يحمل آثارا منه. استشيري الطبيب إذا كنت تعانين من السيلياك أو حساسية الشوفان.",
+   "used_in": [
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Cucumis Sativus Fruit Extract",
+   "name_en": "Cucumber extract",
+   "name_ar": "خلاصة الخيار",
+   "role_en": "Soothes",
+   "role_ar": "يهدئ البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-110"
+   ]
+  },
+  {
+   "inci": "Camellia Sinensis Leaf Extract",
+   "name_en": "Green tea extract",
+   "name_ar": "خلاصة الشاي الأخضر",
+   "role_en": "Antioxidant",
+   "role_ar": "مضاد أكسدة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-106"
+   ]
+  },
+  {
+   "inci": "Phoenix Dactylifera (Date) Fruit Extract",
+   "name_en": "Date fruit extract",
+   "name_ar": "خلاصة التمر",
+   "role_en": "Draws in moisture",
+   "role_ar": "يجذب الرطوبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-107"
+   ]
+  },
+  {
+   "inci": "Niacinamide",
+   "name_en": "Vitamin B3",
+   "name_ar": "فيتامين ب3",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "Helps with uneven tone and visible pores. A few people get short-lived flushing.",
+   "note_ar": "يساعد على توحيد اللون وتقليل مظهر المسام. قد يسبب احمرارا مؤقتا لدى قلة من الناس.",
+   "used_in": [
+    "TL-104",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-207",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "3-O-Ethyl Ascorbic Acid",
+   "name_en": "Stable vitamin C",
+   "name_ar": "فيتامين سي مستقر",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "A stable form of vitamin C that brightens dull skin. Can tingle on first use.",
+   "note_ar": "صيغة مستقرة من فيتامين سي تمنح البشرة الباهتة إشراقا. قد تسبب وخزا خفيفا عند أول استخدام.",
+   "used_in": [
+    "TL-103"
+   ]
+  },
+  {
+   "inci": "Ferulic Acid",
+   "name_en": "Ferulic acid",
+   "name_ar": "حمض الفيروليك",
+   "role_en": "Antioxidant",
+   "role_ar": "مضاد أكسدة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103"
+   ]
+  },
+  {
+   "inci": "Acetyl Glucosamine",
+   "name_en": "Acetyl glucosamine",
+   "name_ar": "أسيتيل غلوكوزامين",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103"
+   ]
+  },
+  {
+   "inci": "Ascorbyl Palmitate",
+   "name_en": "Vitamin C ester",
+   "name_ar": "إستر فيتامين سي",
+   "role_en": "Antioxidant",
+   "role_ar": "مضاد أكسدة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102"
+   ]
+  },
+  {
+   "inci": "Zinc PCA",
+   "name_en": "Zinc PCA",
+   "name_ar": "زنك PCA",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-104"
+   ]
+  },
+  {
+   "inci": "Salicylic Acid",
+   "name_en": "Salicylic acid (BHA)",
+   "name_ar": "حمض الساليسيليك (BHA)",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [
+    "bha"
+   ],
+   "note_en": "Clears inside pores. Do not use if you are allergic to aspirin. Not for children under 3. Ask your doctor first if you are pregnant or breastfeeding.",
+   "note_ar": "ينظف المسام من الداخل. لا تستخدميه إذا كانت لديك حساسية من الأسبرين. غير مناسب للأطفال دون 3 سنوات. استشيري الطبيب أولا أثناء الحمل أو الرضاعة.",
+   "used_in": [
+    "TL-106"
+   ]
+  },
+  {
+   "inci": "Retinol",
+   "name_en": "Vitamin A",
+   "name_ar": "فيتامين أ",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [
+    "retinoid"
+   ],
+   "note_en": "Smooths the look of fine lines. Do not use while pregnant or trying to conceive. Can cause dryness and peeling at first. Use at night, with sunscreen by day.",
+   "note_ar": "يقلل مظهر الخطوط الدقيقة. لا يستخدم أثناء الحمل أو عند التخطيط له. قد يسبب جفافا وتقشرا في البداية. يستخدم ليلا مع واقي شمس نهارا.",
+   "used_in": [
+    "TL-105"
+   ]
+  },
+  {
+   "inci": "Caffeine",
+   "name_en": "Caffeine",
+   "name_ar": "كافيين",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-110",
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Acetyl Tetrapeptide-5",
+   "name_en": "Peptide",
+   "name_ar": "ببتيد",
+   "role_en": "Active ingredient",
+   "role_ar": "مكون فعال",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-110"
+   ]
+  },
+  {
+   "inci": "Ceramide NP",
+   "name_en": "Ceramide",
+   "name_ar": "سيراميد NP",
+   "role_en": "Supports the skin barrier",
+   "role_ar": "يدعم حاجز البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-105",
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Ceramide AP",
+   "name_en": "Ceramide",
+   "name_ar": "سيراميد AP",
+   "role_en": "Supports the skin barrier",
+   "role_ar": "يدعم حاجز البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Ceramide EOP",
+   "name_en": "Ceramide",
+   "name_ar": "سيراميد EOP",
+   "role_en": "Supports the skin barrier",
+   "role_ar": "يدعم حاجز البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Cholesterol",
+   "name_en": "Cholesterol",
+   "name_ar": "كوليسترول",
+   "role_en": "Supports the skin barrier",
+   "role_ar": "يدعم حاجز البشرة",
+   "flags": [
+    "origin"
+   ],
+   "note_en": "Can be made from wool grease or from plants. Our demo specification is plant-derived.",
+   "note_ar": "يمكن أن يأتي من دهن الصوف أو من النبات. مواصفاتنا التجريبية تعتمد المصدر النباتي.",
+   "used_in": [
+    "TL-105",
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Phytosphingosine",
+   "name_en": "Phytosphingosine",
+   "name_ar": "فيتوسفينغوزين",
+   "role_en": "Supports the skin barrier",
+   "role_ar": "يدعم حاجز البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-108"
+   ]
+  },
+  {
+   "inci": "Squalane",
+   "name_en": "Squalane (from sugarcane)",
+   "name_ar": "سكوالين من قصب السكر",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102",
+    "TL-105",
+    "TL-107",
+    "TL-108",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-302",
+    "TL-306",
+    "TL-308",
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "Caprylic/Capric Triglyceride",
+   "name_en": "Light coconut or palm-derived oil",
+   "name_ar": "زيت خفيف من جوز الهند أو النخيل",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "coconut"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102",
+    "TL-105",
+    "TL-108",
+    "TL-204",
+    "TL-304",
+    "TL-305",
+    "TL-308",
+    "TL-402",
+    "TL-504",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Helianthus Annuus Seed Oil",
+   "name_en": "Sunflower seed oil",
+   "name_ar": "زيت بذور دوار الشمس",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102"
+   ]
+  },
+  {
+   "inci": "Butyrospermum Parkii Butter",
+   "name_en": "Shea butter",
+   "name_ar": "زبدة الشيا",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "shea"
+   ],
+   "note_en": "Comes from the nut of the shea tree. Refined shea holds very little protein, but ask your doctor first if you have a nut allergy.",
+   "note_ar": "تأتي من ثمرة شجرة الشيا. الزبدة المكررة تحتوي على بروتين قليل جدا، لكن استشيري الطبيب أولا إذا كانت لديك حساسية من المكسرات.",
+   "used_in": [
+    "TL-102",
+    "TL-108",
+    "TL-301",
+    "TL-307",
+    "TL-308",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Prunus Amygdalus Dulcis Oil",
+   "name_en": "Sweet almond oil",
+   "name_ar": "زيت اللوز الحلو",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "nut"
+   ],
+   "note_en": "A tree nut oil. Avoid if you have a nut allergy.",
+   "note_ar": "زيت من المكسرات. تجنبيه إذا كانت لديك حساسية من المكسرات.",
+   "used_in": [
+    "TL-307"
+   ]
+  },
+  {
+   "inci": "Prunus Armeniaca Kernel Oil",
+   "name_en": "Apricot kernel oil",
+   "name_ar": "زيت نواة المشمش",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "kernel"
+   ],
+   "note_en": "A fruit kernel oil related to almond. Ask your doctor first if you have a nut allergy.",
+   "note_ar": "زيت نواة فاكهة قريبة من اللوز. استشيري الطبيب أولا إذا كانت لديك حساسية من المكسرات.",
+   "used_in": [
+    "TL-504"
+   ]
+  },
+  {
+   "inci": "Cocos Nucifera Oil",
+   "name_en": "Coconut oil",
+   "name_ar": "زيت جوز الهند",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "coconut"
+   ],
+   "note_en": "Avoid if you are allergic to coconut. Can clog pores on breakout-prone skin.",
+   "note_ar": "تجنبيه إذا كانت لديك حساسية من جوز الهند. قد يسد المسام لدى البشرة المعرضة للحبوب.",
+   "used_in": [
+    "TL-307"
+   ]
+  },
+  {
+   "inci": "Simmondsia Chinensis Seed Oil",
+   "name_en": "Jojoba oil",
+   "name_ar": "زيت الجوجوبا",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-302",
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "Rosa Canina Fruit Oil",
+   "name_en": "Rosehip oil",
+   "name_ar": "زيت ثمر الورد",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "Ricinus Communis Seed Oil",
+   "name_en": "Castor oil",
+   "name_ar": "زيت الخروع",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-301",
+    "TL-302"
+   ]
+  },
+  {
+   "inci": "Octyldodecanol",
+   "name_en": "Octyldodecanol",
+   "name_ar": "أوكتيل دوديكانول",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-204",
+    "TL-206",
+    "TL-301",
+    "TL-302",
+    "TL-304"
+   ]
+  },
+  {
+   "inci": "Hydrogenated Vegetable Oil",
+   "name_en": "Hydrogenated vegetable oil",
+   "name_ar": "زيت نباتي مهدرج",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-305",
+    "TL-402"
+   ]
+  },
+  {
+   "inci": "Hydrogenated Polyisobutene",
+   "name_en": "Hydrogenated polyisobutene",
+   "name_ar": "بولي إيزوبوتين مهدرج",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-304",
+    "TL-306",
+    "TL-308"
+   ]
+  },
+  {
+   "inci": "Polybutene",
+   "name_en": "Polybutene",
+   "name_ar": "بولي بوتين",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-304"
+   ]
+  },
+  {
+   "inci": "Isododecane",
+   "name_en": "Isododecane",
+   "name_ar": "إيزودوديكان",
+   "role_en": "Base or solvent",
+   "role_ar": "أساس أو مذيب",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-303"
+   ]
+  },
+  {
+   "inci": "C12-15 Alkyl Benzoate",
+   "name_en": "C12-15 alkyl benzoate",
+   "name_ar": "بنزوات الألكيل C12-15",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Dibutyl Adipate",
+   "name_en": "Dibutyl adipate",
+   "name_ar": "ثنائي بوتيل أديبات",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Lanolin",
+   "name_en": "Lanolin (wool wax)",
+   "name_ar": "لانولين (شمع الصوف)",
+   "role_en": "Softens skin",
+   "role_ar": "ينعم البشرة",
+   "flags": [
+    "animal"
+   ],
+   "note_en": "Comes from sheep's wool, so it is not vegan. A known allergen for some people.",
+   "note_ar": "يأتي من صوف الأغنام، لذلك ليس نباتيا. مسبب حساسية معروف لدى بعض الناس.",
+   "used_in": [
+    "TL-308"
+   ]
+  },
+  {
+   "inci": "Dimethicone",
+   "name_en": "Silicone",
+   "name_ar": "سيليكون",
+   "role_en": "Slip and wear",
+   "role_ar": "انسيابية وثبات",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-107",
+    "TL-201",
+    "TL-202",
+    "TL-205",
+    "TL-206",
+    "TL-301",
+    "TL-303",
+    "TL-404",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "PEG-10 Dimethicone",
+   "name_en": "Silicone emulsifier",
+   "name_ar": "مستحلب سيليكوني",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Trimethylsiloxysilicate",
+   "name_en": "Silicone resin",
+   "name_ar": "راتنج سيليكوني",
+   "role_en": "Holds makeup in place",
+   "role_ar": "يثبت المكياج",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-303"
+   ]
+  },
+  {
+   "inci": "Polymethylsilsesquioxane",
+   "name_en": "Silicone powder",
+   "name_ar": "بودرة سيليكون",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Triethoxycaprylylsilane",
+   "name_en": "Pigment coating",
+   "name_ar": "مغلف للأصباغ",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Silica Dimethyl Silylate",
+   "name_en": "Treated silica",
+   "name_ar": "سيليكا معالجة",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [
+    "silicone"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-304",
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "Cera Alba",
+   "name_en": "Beeswax",
+   "name_ar": "شمع العسل",
+   "role_en": "Gives structure",
+   "role_ar": "يمنح التماسك",
+   "flags": [
+    "animal"
+   ],
+   "note_en": "Made by bees, so it is not vegan.",
+   "note_ar": "ينتجه النحل، لذلك ليس نباتيا.",
+   "used_in": [
+    "TL-302",
+    "TL-307"
+   ]
+  },
+  {
+   "inci": "Euphorbia Cerifera Cera",
+   "name_en": "Candelilla wax",
+   "name_ar": "شمع الكانديليلا",
+   "role_en": "Gives structure",
+   "role_ar": "يمنح التماسك",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102",
+    "TL-204",
+    "TL-301",
+    "TL-305",
+    "TL-308",
+    "TL-402"
+   ]
+  },
+  {
+   "inci": "Copernicia Cerifera Cera",
+   "name_en": "Carnauba wax",
+   "name_ar": "شمع الكرنوبا",
+   "role_en": "Gives structure",
+   "role_ar": "يمنح التماسك",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-204",
+    "TL-301",
+    "TL-302",
+    "TL-305",
+    "TL-402"
+   ]
+  },
+  {
+   "inci": "Cetearyl Alcohol",
+   "name_en": "Fatty alcohol",
+   "name_ar": "كحول دهني",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "A waxy, moisturising alcohol. Not the drying kind and not drinking alcohol.",
+   "note_ar": "كحول شمعي مرطب. ليس من النوع المجفف وليس كحول الشرب.",
+   "used_in": [
+    "TL-105",
+    "TL-108",
+    "TL-109",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Cetearyl Glucoside",
+   "name_en": "Cetearyl glucoside",
+   "name_ar": "سيتيريل غلوكوزيد",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-105"
+   ]
+  },
+  {
+   "inci": "Glyceryl Stearate",
+   "name_en": "Glyceryl stearate",
+   "name_ar": "غليسريل ستيرات",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-108",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "PEG-100 Stearate",
+   "name_en": "PEG-100 stearate",
+   "name_ar": "ستيرات PEG-100",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-108",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "PEG-20 Glyceryl Triisostearate",
+   "name_en": "PEG-20 glyceryl triisostearate",
+   "name_ar": "PEG-20 غليسريل ثلاثي إيزوستيرات",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102"
+   ]
+  },
+  {
+   "inci": "Potassium Cetyl Phosphate",
+   "name_en": "Potassium cetyl phosphate",
+   "name_ar": "فوسفات سيتيل البوتاسيوم",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Polysorbate 20",
+   "name_en": "Polysorbate 20",
+   "name_ar": "بوليسوربات 20",
+   "role_en": "Blends oil and water",
+   "role_ar": "يمزج الزيت بالماء",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-106",
+    "TL-208",
+    "TL-403"
+   ]
+  },
+  {
+   "inci": "Cocamidopropyl Betaine",
+   "name_en": "Mild coconut-derived cleanser",
+   "name_ar": "منظف لطيف من جوز الهند",
+   "role_en": "Cleans",
+   "role_ar": "ينظف",
+   "flags": [
+    "coconut"
+   ],
+   "note_en": "Mild for most people, but a known allergen for a few.",
+   "note_ar": "لطيف على معظم الناس لكنه قد يسبب حساسية لدى قلة منهم.",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Sodium Lauroyl Methyl Isethionate",
+   "name_en": "Mild sulphate-free cleanser",
+   "name_ar": "منظف لطيف خال من السلفات",
+   "role_en": "Cleans",
+   "role_ar": "ينظف",
+   "flags": [
+    "coconut"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Coco-Glucoside",
+   "name_en": "Mild coconut and sugar cleanser",
+   "name_ar": "منظف من جوز الهند والسكر",
+   "role_en": "Cleans",
+   "role_ar": "ينظف",
+   "flags": [
+    "coconut"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine",
+   "name_en": "UV filter (Tinosorb S type)",
+   "name_ar": "مرشح أشعة فوق بنفسجية",
+   "role_en": "UV filter",
+   "role_ar": "مرشح أشعة",
+   "flags": [
+    "uv"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Diethylamino Hydroxybenzoyl Hexyl Benzoate",
+   "name_en": "UVA filter",
+   "name_ar": "مرشح UVA",
+   "role_en": "UV filter",
+   "role_ar": "مرشح أشعة",
+   "flags": [
+    "uv"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Ethylhexyl Triazone",
+   "name_en": "UVB filter",
+   "name_ar": "مرشح UVB",
+   "role_en": "UV filter",
+   "role_ar": "مرشح أشعة",
+   "flags": [
+    "uv"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Silica",
+   "name_en": "Silica",
+   "name_ar": "سيليكا",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109",
+    "TL-201",
+    "TL-203",
+    "TL-204",
+    "TL-207",
+    "TL-301",
+    "TL-303",
+    "TL-401"
+   ]
+  },
+  {
+   "inci": "Mica",
+   "name_en": "Mica",
+   "name_ar": "ميكا",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-302",
+    "TL-304",
+    "TL-305",
+    "TL-402",
+    "TL-404",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "Synthetic Fluorphlogopite",
+   "name_en": "Lab-made mica",
+   "name_ar": "ميكا مصنعة",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-206",
+    "TL-404",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "Kaolin",
+   "name_en": "Kaolin clay",
+   "name_ar": "طين الكاولين",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203",
+    "TL-205",
+    "TL-301",
+    "TL-305",
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "Zea Mays Starch",
+   "name_en": "Corn starch",
+   "name_ar": "نشا الذرة",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203",
+    "TL-205"
+   ]
+  },
+  {
+   "inci": "Lauroyl Lysine",
+   "name_en": "Lauroyl lysine",
+   "name_ar": "لورويل لايسين",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203"
+   ]
+  },
+  {
+   "inci": "Magnesium Stearate",
+   "name_en": "Magnesium stearate",
+   "name_ar": "ستيرات المغنيسيوم",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203",
+    "TL-205",
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "Disteardimonium Hectorite",
+   "name_en": "Modified clay",
+   "name_ar": "طين معدل",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-303"
+   ]
+  },
+  {
+   "inci": "Tin Oxide",
+   "name_en": "Tin oxide",
+   "name_ar": "أكسيد القصدير",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-206",
+    "TL-404",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "Propylene Carbonate",
+   "name_en": "Propylene carbonate",
+   "name_ar": "كربونات البروبيلين",
+   "role_en": "Base or solvent",
+   "role_ar": "أساس أو مذيب",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-303"
+   ]
+  },
+  {
+   "inci": "Magnesium Sulfate",
+   "name_en": "Magnesium sulphate",
+   "name_ar": "كبريتات المغنيسيوم",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "A mineral salt. Not a cleansing sulphate such as SLS.",
+   "note_ar": "ملح معدني. ليس من السلفات المنظفة مثل SLS.",
+   "used_in": [
+    "TL-201",
+    "TL-202"
+   ]
+  },
+  {
+   "inci": "Sodium Chloride",
+   "name_en": "Salt",
+   "name_ar": "ملح",
+   "role_en": "Texture and feel",
+   "role_ar": "القوام والملمس",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Xanthan Gum",
+   "name_en": "Xanthan gum",
+   "name_ar": "صمغ الزانثان",
+   "role_en": "Thickens",
+   "role_ar": "يكثف القوام",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-104",
+    "TL-401",
+    "TL-403",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "Acacia Senegal Gum",
+   "name_en": "Gum arabic",
+   "name_ar": "صمغ عربي",
+   "role_en": "Holds makeup in place",
+   "role_ar": "يثبت المكياج",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-207"
+   ]
+  },
+  {
+   "inci": "Carbomer",
+   "name_en": "Carbomer",
+   "name_ar": "كاربومير",
+   "role_en": "Thickens",
+   "role_ar": "يكثف القوام",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-105",
+    "TL-107",
+    "TL-108",
+    "TL-110",
+    "TL-207",
+    "TL-406",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Hydroxyethylcellulose",
+   "name_en": "Plant cellulose gum",
+   "name_ar": "صمغ السليلوز",
+   "role_en": "Thickens",
+   "role_ar": "يكثف القوام",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103"
+   ]
+  },
+  {
+   "inci": "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+   "name_en": "Acrylic thickener",
+   "name_ar": "مكثف أكريليك",
+   "role_en": "Thickens",
+   "role_ar": "يكثف القوام",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Acrylates Copolymer",
+   "name_en": "Film former",
+   "name_ar": "مكون غشاء",
+   "role_en": "Holds makeup in place",
+   "role_ar": "يثبت المكياج",
+   "flags": [],
+   "note_en": "Forms the flexible film that holds colour. A finished polymer, not the acrylate monomers linked with nail product allergy.",
+   "note_ar": "يشكل الغشاء المرن الذي يثبت اللون. بوليمر مكتمل وليس مونومرات الأكريلات المرتبطة بحساسية منتجات الأظافر.",
+   "used_in": [
+    "TL-401",
+    "TL-403",
+    "TL-405",
+    "TL-406"
+   ]
+  },
+  {
+   "inci": "PVP",
+   "name_en": "Film former",
+   "name_ar": "مكون غشاء",
+   "role_en": "Holds makeup in place",
+   "role_ar": "يثبت المكياج",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-208",
+    "TL-401",
+    "TL-406"
+   ]
+  },
+  {
+   "inci": "Citric Acid",
+   "name_en": "Citric acid",
+   "name_ar": "حمض الستريك",
+   "role_en": "Sets the pH",
+   "role_ar": "يضبط الحموضة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-103",
+    "TL-104"
+   ]
+  },
+  {
+   "inci": "Sodium Citrate",
+   "name_en": "Sodium citrate",
+   "name_ar": "سترات الصوديوم",
+   "role_en": "Sets the pH",
+   "role_ar": "يضبط الحموضة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103"
+   ]
+  },
+  {
+   "inci": "Sodium Hydroxide",
+   "name_en": "Sodium hydroxide (pH adjuster)",
+   "name_ar": "هيدروكسيد الصوديوم (ضبط الحموضة)",
+   "role_en": "Sets the pH",
+   "role_ar": "يضبط الحموضة",
+   "flags": [],
+   "note_en": "Used in tiny amounts to set the pH. It is neutralised in the finished formula.",
+   "note_ar": "يستخدم بكميات ضئيلة لضبط الحموضة ويتعادل في التركيبة النهائية.",
+   "used_in": [
+    "TL-105",
+    "TL-106",
+    "TL-107",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-207",
+    "TL-406",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Disodium EDTA",
+   "name_en": "Disodium EDTA",
+   "name_ar": "ثنائي صوديوم EDTA",
+   "role_en": "Keeps the formula stable",
+   "role_ar": "يحافظ على ثبات التركيبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-105",
+    "TL-107",
+    "TL-109"
+   ]
+  },
+  {
+   "inci": "Tetrasodium Glutamate Diacetate",
+   "name_en": "Plant-based stabiliser",
+   "name_ar": "مثبت نباتي",
+   "role_en": "Keeps the formula stable",
+   "role_ar": "يحافظ على ثبات التركيبة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101",
+    "TL-106"
+   ]
+  },
+  {
+   "inci": "Tocopherol",
+   "name_en": "Vitamin E",
+   "name_ar": "فيتامين إي",
+   "role_en": "Antioxidant",
+   "role_ar": "مضاد أكسدة",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-102",
+    "TL-103",
+    "TL-105",
+    "TL-109",
+    "TL-201",
+    "TL-202",
+    "TL-203",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-301",
+    "TL-302",
+    "TL-303",
+    "TL-304",
+    "TL-305",
+    "TL-306",
+    "TL-307",
+    "TL-308",
+    "TL-402",
+    "TL-404",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "BHT",
+   "name_en": "BHT (antioxidant)",
+   "name_ar": "BHT (مضاد أكسدة)",
+   "role_en": "Antioxidant",
+   "role_ar": "مضاد أكسدة",
+   "flags": [
+    "bht"
+   ],
+   "note_en": "Keeps vitamin A from breaking down. Used at 0.05% here.",
+   "note_ar": "يمنع تحلل فيتامين أ. نسبته هنا 0.05%.",
+   "used_in": [
+    "TL-105"
+   ]
+  },
+  {
+   "inci": "Phenoxyethanol",
+   "name_en": "Preservative",
+   "name_ar": "مادة حافظة",
+   "role_en": "Keeps germs out",
+   "role_ar": "يمنع نمو الجراثيم",
+   "flags": [
+    "phenoxyethanol"
+   ],
+   "note_en": "Stops bacteria and mould. EU rules cap it at 1%, and we stay at or below 0.9%.",
+   "note_ar": "يمنع البكتيريا والعفن. الحد الأقصى في الاتحاد الأوروبي 1% ونحن لا نتجاوز 0.9%.",
+   "used_in": [
+    "TL-103",
+    "TL-104",
+    "TL-105",
+    "TL-107",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-202",
+    "TL-207",
+    "TL-208",
+    "TL-401",
+    "TL-403",
+    "TL-405",
+    "TL-406",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Ethylhexylglycerin",
+   "name_en": "Preservative booster",
+   "name_ar": "معزز للمواد الحافظة",
+   "role_en": "Keeps germs out",
+   "role_ar": "يمنع نمو الجراثيم",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-103",
+    "TL-104",
+    "TL-105",
+    "TL-107",
+    "TL-108",
+    "TL-109",
+    "TL-110",
+    "TL-201",
+    "TL-202",
+    "TL-207",
+    "TL-401",
+    "TL-403",
+    "TL-405",
+    "TL-406",
+    "TL-504",
+    "TL-505"
+   ]
+  },
+  {
+   "inci": "Sodium Benzoate",
+   "name_en": "Food-grade preservative",
+   "name_ar": "مادة حافظة غذائية",
+   "role_en": "Keeps germs out",
+   "role_ar": "يمنع نمو الجراثيم",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Potassium Sorbate",
+   "name_en": "Food-grade preservative",
+   "name_ar": "مادة حافظة غذائية",
+   "role_en": "Keeps germs out",
+   "role_ar": "يمنع نمو الجراثيم",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-101"
+   ]
+  },
+  {
+   "inci": "Caprylyl Glycol",
+   "name_en": "Caprylyl glycol",
+   "name_ar": "كابريليل غليكول",
+   "role_en": "Keeps germs out",
+   "role_ar": "يمنع نمو الجراثيم",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-203",
+    "TL-205",
+    "TL-206",
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "Alcohol Denat.",
+   "name_en": "Denatured alcohol",
+   "name_ar": "كحول معدل",
+   "role_en": "Base or solvent",
+   "role_ar": "أساس أو مذيب",
+   "flags": [
+    "alcohol"
+   ],
+   "note_en": "Quick-drying alcohol. Flammable. Can dry or sting sensitive skin.",
+   "note_ar": "كحول سريع الجفاف. قابل للاشتعال. قد يجفف البشرة الحساسة أو يلسعها.",
+   "used_in": [
+    "TL-208",
+    "TL-501",
+    "TL-502",
+    "TL-503"
+   ]
+  },
+  {
+   "inci": "Rosa Damascena Flower Water",
+   "name_en": "Damask rose water",
+   "name_ar": "ماء الورد الدمشقي",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "essential"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-208"
+   ]
+  },
+  {
+   "inci": "Rosa Damascena Flower Oil",
+   "name_en": "Damask rose oil",
+   "name_ar": "زيت الورد الدمشقي",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "fragrance",
+    "essential"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Santalum Album Oil",
+   "name_en": "Sandalwood oil",
+   "name_ar": "زيت الصندل",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "fragrance",
+    "essential"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Mentha Piperita Oil",
+   "name_en": "Peppermint oil",
+   "name_ar": "زيت النعناع",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "fragrance",
+    "essential"
+   ],
+   "note_en": "Gives a cooling tingle. Skip it on cracked lips.",
+   "note_ar": "يمنح إحساسا بالبرودة. تجنبيه على الشفاه المتشققة.",
+   "used_in": [
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "Parfum",
+   "name_en": "Fragrance blend",
+   "name_ar": "مزيج عطري",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "fragrance"
+   ],
+   "note_en": "A mix of scent ingredients. The most common cause of cosmetic contact allergy, so patch test first.",
+   "note_ar": "مزيج من المكونات العطرية. من أكثر أسباب حساسية التلامس شيوعا، لذلك جربيه على مساحة صغيرة أولا.",
+   "used_in": [
+    "TL-501",
+    "TL-502",
+    "TL-503",
+    "TL-504",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Aroma",
+   "name_en": "Flavour",
+   "name_ar": "نكهة",
+   "role_en": "Scent or flavour",
+   "role_ar": "رائحة أو نكهة",
+   "flags": [
+    "fragrance"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-304",
+    "TL-307",
+    "TL-308"
+   ]
+  },
+  {
+   "inci": "Linalool",
+   "name_en": "Linalool",
+   "name_ar": "لينالول",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-501",
+    "TL-502",
+    "TL-503",
+    "TL-504",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Limonene",
+   "name_en": "Limonene",
+   "name_ar": "ليمونين",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-306",
+    "TL-501",
+    "TL-502",
+    "TL-504"
+   ]
+  },
+  {
+   "inci": "Citronellol",
+   "name_en": "Citronellol",
+   "name_ar": "سيترونيلول",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-208",
+    "TL-501",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Geraniol",
+   "name_en": "Geraniol",
+   "name_ar": "جيرانيول",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-208",
+    "TL-501",
+    "TL-502",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Coumarin",
+   "name_en": "Coumarin",
+   "name_ar": "كومارين",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-501",
+    "TL-502",
+    "TL-503"
+   ]
+  },
+  {
+   "inci": "Eugenol",
+   "name_en": "Eugenol",
+   "name_ar": "أوجينول",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-501",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Citral",
+   "name_en": "Citral",
+   "name_ar": "سيترال",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-501",
+    "TL-502",
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Farnesol",
+   "name_en": "Farnesol",
+   "name_ar": "فارنيسول",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-506"
+   ]
+  },
+  {
+   "inci": "Vanillin",
+   "name_en": "Vanillin",
+   "name_ar": "فانيلين",
+   "role_en": "Part of the scent, declared as an allergen",
+   "role_ar": "جزء من الرائحة ومعلن كمسبب حساسية",
+   "flags": [
+    "allergen"
+   ],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-304",
+    "TL-307",
+    "TL-308",
+    "TL-503"
+   ]
+  },
+  {
+   "inci": "CI 77891",
+   "name_en": "Titanium dioxide (white)",
+   "name_ar": "ثاني أكسيد التيتانيوم (أبيض)",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "The concern about titanium dioxide is breathing in loose dust. Our pressed and liquid products keep it bound. Tap off excess and avoid inhaling powder.",
+   "note_ar": "القلق المرتبط بثاني أكسيد التيتانيوم يتعلق باستنشاق الغبار. يبقى مرتبطا في منتجاتنا المضغوطة والسائلة. انفضي الزائد وتجنبي استنشاق البودرة.",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-301",
+    "TL-302",
+    "TL-303",
+    "TL-304",
+    "TL-305",
+    "TL-404",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "CI 77491",
+   "name_en": "Red iron oxide",
+   "name_ar": "أكسيد الحديد الأحمر",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-203",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-301",
+    "TL-302",
+    "TL-303",
+    "TL-304",
+    "TL-305",
+    "TL-401",
+    "TL-402",
+    "TL-404",
+    "TL-405",
+    "TL-406"
+   ]
+  },
+  {
+   "inci": "CI 77492",
+   "name_en": "Yellow iron oxide",
+   "name_ar": "أكسيد الحديد الأصفر",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-203",
+    "TL-204",
+    "TL-205",
+    "TL-206",
+    "TL-301",
+    "TL-302",
+    "TL-303",
+    "TL-305",
+    "TL-401",
+    "TL-402",
+    "TL-404",
+    "TL-405",
+    "TL-406"
+   ]
+  },
+  {
+   "inci": "CI 77499",
+   "name_en": "Black iron oxide",
+   "name_ar": "أكسيد الحديد الأسود",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-201",
+    "TL-202",
+    "TL-203",
+    "TL-204",
+    "TL-205",
+    "TL-301",
+    "TL-303",
+    "TL-305",
+    "TL-401",
+    "TL-402",
+    "TL-404",
+    "TL-406"
+   ]
+  },
+  {
+   "inci": "CI 77266",
+   "name_en": "Carbon black",
+   "name_ar": "أسود الكربون",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-401",
+    "TL-402",
+    "TL-403"
+   ]
+  },
+  {
+   "inci": "CI 77510",
+   "name_en": "Ferric ferrocyanide (Prussian blue)",
+   "name_ar": "أزرق بروسي",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-402"
+   ]
+  },
+  {
+   "inci": "CI 77007",
+   "name_en": "Ultramarine",
+   "name_ar": "ألترامارين",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "CI 77288",
+   "name_en": "Chromium oxide green",
+   "name_ar": "أخضر أكسيد الكروم",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-404"
+   ]
+  },
+  {
+   "inci": "CI 77742",
+   "name_en": "Manganese violet",
+   "name_ar": "بنفسجي المنغنيز",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-404",
+    "TL-405"
+   ]
+  },
+  {
+   "inci": "CI 15850",
+   "name_en": "Red 7",
+   "name_ar": "أحمر 7",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-204",
+    "TL-301",
+    "TL-303",
+    "TL-304",
+    "TL-305",
+    "TL-306",
+    "TL-307",
+    "TL-308"
+   ]
+  },
+  {
+   "inci": "CI 45410",
+   "name_en": "Red 28",
+   "name_ar": "أحمر 28",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-301",
+    "TL-303"
+   ]
+  },
+  {
+   "inci": "CI 19140",
+   "name_en": "Yellow 5 (tartrazine)",
+   "name_ar": "أصفر 5 (تارترازين)",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-204",
+    "TL-304",
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "CI 42090",
+   "name_en": "Blue 1",
+   "name_ar": "أزرق 1",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [],
+   "note_en": "",
+   "note_ar": "",
+   "used_in": [
+    "TL-204",
+    "TL-301",
+    "TL-303",
+    "TL-306"
+   ]
+  },
+  {
+   "inci": "CI 75470",
+   "name_en": "Carmine (from insects)",
+   "name_ar": "كارمين (من الحشرات)",
+   "role_en": "Colour",
+   "role_ar": "لون",
+   "flags": [
+    "animal",
+    "carmine"
+   ],
+   "note_en": "A red colour made from cochineal insects. Not vegan, and many people avoid it for halal reasons. Can cause allergy in rare cases.",
+   "note_ar": "لون أحمر من حشرة القرمز. ليس نباتيا، ويتجنبه كثيرون لأسباب تتعلق بالحلال. قد يسبب حساسية في حالات نادرة.",
+   "used_in": [
+    "TL-302"
+   ]
+  }
+ ]
+}
