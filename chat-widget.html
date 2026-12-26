@@ -1,18 +1,82 @@
 <!--
-  PASTE YOUR CHAT WIDGET SCRIPT BELOW THIS COMMENT.
-  It is loaded on every page, in English and Arabic, just before </body>.
-
-  To open your widget from the "Ask about this product" and "Order in chat" buttons,
-  also add an adapter. It receives everything the agent needs to know:
-
-  <script>
-    window.tallaChat = function (context) {
-      // context.message   ready-to-send text in the shopper's language
-      // context.product   id, name, price, url (null on general help buttons)
-      // context.variant   sku, shade, size, stock
-      // context.intent    "ask", "order" or "help"
-      // context.lang      "en" or "ar"
-      // Example: MyWidget.open(); MyWidget.send(context.message);
-    };
-  </script>
+  Talla chat widget (octwin.ai). Loaded on every page, English and Arabic, by assets/chat-loader.js.
+  Public file: it holds only public ids. No identity secret and no oct_ token belong here.
 -->
+<script src="https://staging.octwin.ai/widget.js"></script>
+<script>
+(function () {
+  if (window.__tallaWidget) return;            // never mount two widgets
+  window.__tallaWidget = true;
+
+  var CFG = {
+    tenantSlug: 'cequens1122',
+    projectSlug: 'demo-store',
+    widgetId: '30a608e3-3519-4e61-b6a5-1fda0a9a040f',
+    baseUrl: 'https://staging.octwin.ai',
+    accent: '#6A0F28'
+  };
+  // Flow names and their inputs in the Talla pack.
+  var FLOWS = {
+    ask:   { flow: 'product_detail',  with: function (c) { return { sku: c.variant.sku, lang: lang }; } },
+    order: { flow: 'order',           with: function (c) { return { sku: c.variant.sku, qty: c.quantity || 1, lang: lang }; } },
+    help:  { flow: 'home',            with: function () { return { lang: lang }; } }
+  };
+
+  var lang = document.documentElement.lang === 'ar' ? 'ar' : 'en';
+  var queue = [];
+  var ready = false;
+
+  function start() {
+    var P = window.PlatformChat;
+    if (!P || typeof P.init !== 'function') return false;
+    P.init(Object.assign({ locale: lang }, CFG));
+    ready = true;
+    queue.splice(0).forEach(run);
+    lift();
+    return true;
+  }
+
+  function run(c) {
+    var P = window.PlatformChat;
+    var f = FLOWS[c && c.intent] || FLOWS.help;
+    var opts = {};
+    if (c && c.intent !== 'help' && !(c.variant && c.variant.sku)) f = FLOWS.help;
+    opts.flow = f.flow;
+    opts['with'] = f.with(c);
+    P.open(opts);                                // the widget queues this until it is connected
+  }
+
+  // Every chat button on the site calls openChat(), which calls this.
+  window.tallaChat = function (context) {
+    if (ready) run(context); else queue.push(context);
+  };
+
+  // Keep the chat bubble above the sticky buy bar on phones (class "stick").
+  function lift() {
+    var host = document.querySelector('div[data-platform-chat]');
+    if (!host || !host.shadowRoot) return setTimeout(lift, 300);
+    var st = document.createElement('style');
+    st.textContent =
+      'div[style*="bottom: 20px"]{bottom:calc(20px + var(--talla-lift,0px))!important}' +
+      'div[style*="bottom: 88px"]{bottom:calc(88px + var(--talla-lift,0px))!important;' +
+      'max-height:calc(100vh - 132px - var(--talla-lift,0px))!important}';
+    host.shadowRoot.appendChild(st);
+    function measure() {
+      var bar = document.querySelector('.stick');
+      var h = bar && getComputedStyle(bar).display !== 'none' ? bar.getBoundingClientRect().height : 0;
+      host.style.setProperty('--talla-lift', Math.ceil(h) + 'px');
+    }
+    measure();
+    window.addEventListener('resize', measure);
+    if (window.ResizeObserver) {
+      var bar = document.querySelector('.stick');
+      if (bar) new ResizeObserver(measure).observe(bar);
+    }
+  }
+
+  // The loader runs this after the page has loaded, so start now; retry briefly if widget.js is slow.
+  if (!start()) {
+    var tries = 0, t = setInterval(function () { if (start() || ++tries > 40) clearInterval(t); }, 250);
+  }
+})();
+</script>
