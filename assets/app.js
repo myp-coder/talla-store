@@ -1,12 +1,20 @@
-/* Talla storefront. No dependencies. Everything a shopper does is kept in this browser only. */
+/* Talla storefront. No dependencies. Stock, orders and tracking come from the Talla back office (API below).
+   If API is empty, everything a shopper does is kept in this browser only, as before. */
 (() => {
 const D = document, H = D.documentElement, ar = H.lang === 'ar', L = ar ? 'ar' : 'en', B = H.dataset.base, P = H.dataset.lp, page = D.body.dataset.page;
+/* ---- back office: live stock, orders, payment and tracking */
+const API = 'https://talla-backoffice-production.up.railway.app';
+const bo = (path, body) => fetch(API + path, body === undefined ? {} : { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(async r => { if (r.status >= 500) throw Error('down'); return { ok: r.ok, status: r.status, j: await r.json().catch(() => ({})) }; });
+let live = false, paused = false;
 const $ = (s, r = D) => r.querySelector(s), $$ = (s, r = D) => [...r.querySelectorAll(s)], t = (en, a) => ar ? a : en, F = (o, k) => o[k + '_' + L];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const aed = n => { const s = (Math.round(n * 100) / 100).toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); return ar ? s + ' درهم' : 'AED ' + s; };
 const mem = {}, st = { get(k, d) { try { return JSON.parse(localStorage.getItem('talla.' + k)) ?? d; } catch { return mem[k] ?? d; } }, set(k, v) { mem[k] = v; try { localStorage.setItem('talla.' + k, JSON.stringify(v)); } catch { } } };
 const once = f => { let p; return () => p ||= f(); }, load = f => once(() => fetch(B + f).then(r => { if (!r.ok) throw Error(f); return r.json(); }));
-const data = window.tallaData = load('products.json'), policy = load('policies.json'), demos = load('demo-orders.json');
+const data = window.tallaData = once(async () => { const d = await fetch(B + 'products.json').then(r => r.json()); if (!API) return d; try { const s = await bo('/api/stock?all=1'); if (!s.ok) throw 0; const q = {}; s.j.items.forEach(i => q[i.sku] = i.available); d.products.forEach(p => p.stock.forEach(v => { if (v.sku in q) v.qty = q[v.sku]; })); live = true; } catch { paused = true; } pauseNote(); return d; });
+const policy = load('policies.json'), demos = load('demo-orders.json');
+const PAUSED = () => t('Ordering is paused for a few minutes. You can keep browsing, and the chat can take your number for a call back.', 'الطلب متوقف لبضع دقائق. يمكنك متابعة التصفح، ويمكن للمحادثة أخذ رقمك لنعاود الاتصال بك.');
+function pauseNote() { if (!paused || $('[data-paused]')) return; const n = D.createElement('p'); n.className = 'alert'; n.dataset.paused = ''; n.setAttribute('role', 'status'); n.style.cssText = 'margin:0;border-radius:0;text-align:center'; n.textContent = PAUSED(); D.body.prepend(n); $$('[data-place]').forEach(b => b.disabled = true); }
 const ic = n => ({ x: '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>' }[n]);
 const toast = m => { const e = $('#toast'); e.textContent = m; e.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('on'), 2600); };
 const r2 = n => Math.round(n * 100) / 100, count = n => ar ? (n === 1 ? 'منتج واحد' : n === 2 ? 'منتجان' : `${n} ${n % 100 > 2 && n % 100 < 11 ? 'منتجات' : 'منتجا'}`) : `${n} ${n === 1 ? 'product' : 'products'}`;
@@ -27,7 +35,7 @@ async function drawEta() {
 D.addEventListener('change', e => { if (e.target.matches('[data-emirate]')) { st.set('emirate', e.target.value); drawEta(); D.dispatchEvent(new Event('talla:emirate')); } });
 
 /* ---- catalogue and stock */
-const sold = () => st.get('sold', {}), left = v => Math.max(0, v.qty - (sold()[v.sku] || 0));
+const sold = () => st.get('sold', {}), left = v => live ? Math.max(0, v.qty) : Math.max(0, v.qty - (sold()[v.sku] || 0));
 const find = (d, sku) => { for (const p of d.products) { const v = p.stock.find(s => s.sku === sku); if (v) return { p, v, z: p.sizes.find(s => s.id === v.size), c: p.colours.find(c => c.id === v.colour) }; } };
 const unit = z => z.sale_price || z.price_aed, vname = x => [x.c && F(x.c, 'name'), F(x.z, 'label')].filter(Boolean).join(t(', ', '، ')), pic = x => B + (x.c ? x.c.image : x.p.images[0].url).replace('.webp', '-s.webp');
 
@@ -182,24 +190,44 @@ async function checkout() {
     const x = eta(pol, T.em), dv = v => (new Date(v)).toISOString().slice(0, 10), share = l => { if (!T.disc) return 0; const base = T.lines.filter(q => T.elig === 'all' || !q.z.sale_price).reduce((a, q) => a + unit(q.z) * q.qty, 0); return T.elig === 'all' || !l.z.sale_price ? T.disc * unit(l.z) / base : 0; };
     const ord = { id: 'TL-' + (100000 + Math.floor(Math.random() * 799999)), at: Date.now(), name: E.name.value.trim(), phone: tel(E.phone.value), email: E.email.value.trim(), emirate: E.emirate.value, area: E.area.value.trim(), street: E.street.value.trim(), notes: E.notes.value.trim(), ship: o.ship, pay: o.pay, wrap: o.wrap, giftnote: o.wrap ? E.giftnote.value.trim() : '', step: 0, eta: o.ship === 'same_day' ? [dv(uae()), dv(uae())] : [dv(x.min), dv(x.max)], items: T.lines.map(l => ({ sku: l.v.sku, qty: l.qty, price: unit(l.z), paid: r2(unit(l.z) - share(l)) })), sub: T.sub, disc: T.disc, code: T.disc || T.freeShip ? T.code : '', shipFee: T.ship, wrapFee: T.wrap, codFee: T.fee, total: T.total, vat: T.vat };
     const dr = {}; ['name', 'phone', 'email', 'area', 'street', 'notes', 'giftnote', 'pay', 'ship'].forEach(k => dr[k] = E[k].value); dr.wrap = E.wrap.checked; try { sessionStorage.setItem('talla.draft', JSON.stringify(dr)); } catch { } st.set('pending', ord);
+    if (API) return placeLive(ord, T);
     if (o.pay === 'cod') return finish(ord); location.href = 'pay.html';
   };
+}
+/* Checkout through the back office: it prices the basket again, holds the stock and gives the order number. */
+async function placeLive(ord, T) {
+  const a = $('.alert'), btn = $('[data-place]'), say = m => { btn.disabled = paused; a.hidden = false; a.textContent = m; a.scrollIntoView({ block: 'center' }); };
+  if (paused) return say(PAUSED());
+  btn.disabled = true;
+  try {
+    const q = await bo('/api/quotes', { items: ord.items.map(i => ({ sku: i.sku, qty: i.qty })), emirate: ord.emirate, code: ord.code || T.code || null, payment: ord.pay, gift_wrap: !!ord.wrap, same_day: ord.ship === 'same_day' });
+    if (!q.ok || !q.j.ok) { const s = q.j.short && q.j.short[0]; return say(s ? t(`We only have ${s.available} of ${s.name} left. Change the quantity in your bag.`, `بقي ${s.available} فقط من ${s.name}. عدلي الكمية في السلة.`) : t('We could not price this order. Check the code and the payment, then try again.', 'لم نتمكن من تسعير الطلب. تحققي من الرمز وطريقة الدفع ثم حاولي مجددا.')); }
+    ord.key ||= 'web-' + ord.id + '-' + ord.at;
+    const r = await bo('/api/orders', { quote_id: q.j.quote_id, request_key: ord.key, name: ord.name, phone: ord.phone, area: ord.area, address: ord.street + (ord.notes ? ' (' + ord.notes + ')' : ''), lang: L });
+    if (!r.ok) return say(r.j.error === 'price_changed' ? t(`The total is now ${aed(r.j.new_total)}. Check your order and place it again.`, `أصبح المجموع ${aed(r.j.new_total)}. راجعي طلبك ثم أرسليه مجددا.`) : r.j.error === 'out_of_stock' ? t('One item just sold out. Nothing was ordered. Check your bag.', 'نفد أحد المنتجات للتو. لم يتم الطلب. راجعي السلة.') : t('Nothing was ordered. Please try again.', 'لم يتم الطلب. حاولي مجددا.'));
+    Object.assign(ord, { id: r.j.order_id, bo: true, sub: q.j.items_total, disc: q.j.discount, shipFee: q.j.delivery, wrapFee: q.j.gift_wrap, codFee: q.j.cod_fee, total: q.j.total, vat: q.j.vat_included, eta: [q.j.arrives_from, q.j.arrives_to] });
+    st.set('pending', ord); if (ord.pay === 'cod') return finish(ord); location.href = 'pay.html';
+  } catch { paused = true; pauseNote(); say(PAUSED()); }
 }
 function finish(o) { st.set('orders', [o, ...st.get('orders', [])]); const s = sold(); o.items.forEach(i => s[i.sku] = (s[i.sku] || 0) + i.qty); st.set('sold', s); st.set('cart', []); st.set('code', ''); st.set('pending', null); location.href = 'order.html?id=' + o.id + '&new=1'; }
 function pay() {
   const o = st.get('pending'), el = $('[data-pay]'); if (!o) { el.innerHTML = `<h1 class="h">${t('Nothing to pay for.', 'لا يوجد ما يدفع.')}</h1><a class="btn" href="cart.html">${t('Back to bag', 'العودة إلى السلة')}</a>`; return; }
-  const scr = () => { el.innerHTML = `<h1 class="h">${t('Demo payment', 'دفع تجريبي')}</h1><p>${t('This page stands in for a bank screen. There are no card fields and no money moves.', 'هذه الصفحة بديل عن شاشة البنك. لا توجد حقول بطاقة ولا تنتقل أي أموال.')}</p><div class="box"><dl class="tot">${row(t('Pay to', 'الدفع إلى'), t('Talla (demo)', 'طلة (تجريبي)'))}${row(t('Order', 'الطلب'), `<bdi>${o.id}</bdi>`)}${row(t('Method', 'الطريقة'), o.pay === 'wallet' ? t('Phone wallet', 'محفظة الهاتف') : t('Card', 'بطاقة'))}${row(t('Total', 'المجموع'), aed(o.total), 'g')}</dl></div><button class="btn" data-ok>${t('Approve payment', 'الموافقة على الدفع')}</button><button class="btn ghost" data-no>${t('Decline payment', 'رفض الدفع')}</button><a href="checkout.html">${t('Cancel and go back', 'إلغاء والعودة')}</a>`; $('[data-ok]').onclick = () => wait(() => finish(o)); $('[data-no]').onclick = () => wait(() => location.href = 'checkout.html?declined=1'); };
+  const scr = () => { el.innerHTML = `<h1 class="h">${t('Demo payment', 'دفع تجريبي')}</h1><p>${t('This page stands in for a bank screen. There are no card fields and no money moves.', 'هذه الصفحة بديل عن شاشة البنك. لا توجد حقول بطاقة ولا تنتقل أي أموال.')}</p><div class="box"><dl class="tot">${row(t('Pay to', 'الدفع إلى'), t('Talla (demo)', 'طلة (تجريبي)'))}${row(t('Order', 'الطلب'), `<bdi>${o.id}</bdi>`)}${row(t('Method', 'الطريقة'), o.pay === 'wallet' ? t('Phone wallet', 'محفظة الهاتف') : t('Card', 'بطاقة'))}${row(t('Total', 'المجموع'), aed(o.total), 'g')}</dl></div><button class="btn" data-ok>${t('Approve payment', 'الموافقة على الدفع')}</button><button class="btn ghost" data-no>${t('Decline payment', 'رفض الدفع')}</button><a href="checkout.html">${t('Cancel and go back', 'إلغاء والعودة')}</a>`; $('[data-ok]').onclick = () => wait(async () => { if (o.bo) await bo('/api/payments/' + o.id + '/simulate', { result: 'paid' }).catch(() => 0); finish(o); }); $('[data-no]').onclick = () => wait(async () => { if (o.bo) await bo('/api/payments/' + o.id + '/simulate', { result: 'declined' }).catch(() => 0); st.set('pending', null); location.href = 'checkout.html?declined=1'; }); };
   const wait = f => { el.innerHTML = `<div class="spin"></div><p role="status">${t('Checking with the pretend bank', 'جار التحقق مع البنك الوهمي')}</p>`; setTimeout(f, 1300); }; scr();
 }
 
 /* ---- orders */
 const STEPS = [['placed', 'Order placed', 'تم استلام الطلب'], ['packed', 'Packed', 'تم التجهيز'], ['shipped', 'On its way', 'في الطريق'], ['out_for_delivery', 'Out for delivery', 'خرج للتوصيل'], ['delivered', 'Delivered', 'تم التسليم']];
 async function getOrder(id, ph) {
-  id = id.trim().toUpperCase(); if (/^\d+$/.test(id)) id = 'TL-' + id; const o = st.get('orders', []).find(o => o.id === id && (!ph || o.phone === ph)); if (o) return { ...o, own: true };
+  id = id.trim().toUpperCase(); if (/^\d+$/.test(id)) id = 'TL-' + id; const o = st.get('orders', []).find(o => o.id === id && (!ph || o.phone === ph));
+  // The back office knows every order, from the chat or the website. Order number and mobile must both match.
+  if (API && ((ph && ph !== 'x') || (o && o.bo))) { try { const r = await bo('/api/orders/lookup', { order_id: id, phone: o ? o.phone : ph }); if (r.ok) return fromBO(r.j, o ? o.phone : ph, o); if (o && o.bo) return; } catch { } }
+  if (o) return { ...o, own: true };
   const [s, d, pol] = await Promise.all([demos(), data(), policy()]), x = s.orders.find(o => o.id === id && (!ph || o.phone === ph)); if (!x) return;
   const em = pol.delivery.emirates.find(e => e.id === x.emirate), items = x.items.map(i => { const u = unit(find(d, i.sku).z); return { ...i, price: u, paid: u }; }), sub = items.reduce((a, i) => a + i.price * i.qty, 0), ship = sub >= pol.delivery.free_delivery_threshold_aed ? 0 : em.fee_aed, cf = x.payment === 'cod' ? 10 : 0, at = Date.now() - x.days_ago * DAY, e = eta(pol, em, uae(at)), dv = v => new Date(v).toISOString().slice(0, 10);
   const step = STEPS.findIndex(q => q[0] === x.status); return { id: x.id, at, name: x.name, phone: x.phone, emirate: x.emirate, ship: 'standard', pay: x.payment, step: Math.max(0, step), cancelled: x.status === 'cancelled', eta: step === 4 ? [dv(e.min), dv(e.max)] : [dv(Math.max(e.min, uae())), dv(Math.max(e.max, uae()))], items, sub, disc: 0, shipFee: ship, wrapFee: 0, codFee: cf, total: sub + ship + cf, vat: r2((sub + ship + cf) * 5 / 105), deliveredAt: step === 4 ? Math.min(+e.max - 144e5, Date.now() - DAY) : 0, sample: true };
 }
+const fromBO = (x, ph, base) => { const step = { awaiting_payment: 0, paid: 0, cod: 0, placed: 0, packed: 1, out_for_delivery: 3, delivered: 4, returned: 4 }[x.status] ?? 0, items = x.items.map(i => ({ sku: i.sku, qty: i.qty, price: i.unit_price, paid: i.unit_price })), sub = items.reduce((a, i) => a + i.price * i.qty, 0); return { id: x.order_id, at: Date.parse(x.created_at), name: base ? base.name : '', phone: ph, emirate: x.emirate, ship: base ? base.ship : 'standard', pay: x.payment, step, cancelled: x.status === 'cancelled' || x.status === 'payment_failed', eta: [x.eta, x.eta], items, sub: base ? base.sub : sub, disc: base ? base.disc : 0, code: base ? base.code : '', shipFee: base ? base.shipFee : r2(x.total - sub - (x.payment === 'cod' ? 10 : 0)), wrapFee: base ? base.wrapFee : 0, codFee: x.payment === 'cod' ? 10 : 0, total: x.total, vat: r2(x.total * 5 / 105), deliveredAt: step === 4 ? Date.now() - DAY : 0, street: base ? base.street : '', area: base ? base.area : '', sample: true, live: true }; };
 const upd = (id, ch) => { const os = st.get('orders', []), o = os.find(o => o.id === id); Object.assign(o, ch); st.set('orders', os); };
 async function orderHtml(o, full) {
   const [d, pol] = await Promise.all([data(), policy()]), em = pol.delivery.emirates.find(e => e.id === o.emirate), ls = o.items.map(i => ({ ...find(d, i.sku), ...i })), dd = s => fmt(new Date(s + 'T00:00:00Z'));
