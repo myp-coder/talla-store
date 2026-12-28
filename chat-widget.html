@@ -26,9 +26,19 @@
   var queue = [];
   var ready = false;
 
+  // The widget remembers "open" in localStorage and reopens on every page. Start closed on every page load.
+  function forgetOpen() {
+    try {
+      var pre = 'widget:launcher-open:' + CFG.tenantSlug + ':' + CFG.projectSlug;
+      Object.keys(localStorage).forEach(function (k) { if (k.indexOf(pre) === 0) localStorage.setItem(k, '0'); });
+      localStorage.setItem(pre, '0');
+    } catch (e) {}
+  }
+
   function start() {
     var P = window.PlatformChat;
     if (!P || typeof P.init !== 'function') return false;
+    forgetOpen();
     P.init(Object.assign({ locale: lang }, CFG));
     ready = true;
     queue.splice(0).forEach(run);
@@ -51,7 +61,9 @@
     if (ready) run(context); else queue.push(context);
   };
 
-  // Keep the chat bubble above the sticky buy bar on phones (class "stick").
+  // Keep the buy buttons reachable while the chat is open.
+  // Phone: the bubble and panel sit above the sticky buy bar (class "stick"), not over it.
+  // Wider screens: the page makes room on the side the panel is on.
   function lift() {
     var host = document.querySelector('div[data-platform-chat]');
     if (!host || !host.shadowRoot) return setTimeout(lift, 300);
@@ -59,8 +71,21 @@
     st.textContent =
       'div[style*="bottom: 20px"]{bottom:calc(20px + var(--talla-lift,0px))!important}' +
       'div[style*="bottom: 88px"]{bottom:calc(88px + var(--talla-lift,0px))!important;' +
-      'max-height:calc(100vh - 132px - var(--talla-lift,0px))!important}';
+      'max-height:calc(100vh - 132px - var(--talla-lift,0px))!important}' +
+      '@media (max-width:480px){div[aria-hidden="false"][style*="position: fixed"]{top:64px!important;' +
+      'bottom:var(--talla-lift,0px)!important;height:auto!important;border-radius:16px 16px 0 0!important;' +
+      'box-shadow:0 -8px 32px rgba(0,0,0,.25)!important}}';
     host.shadowRoot.appendChild(st);
+    var page = document.createElement('style');
+    page.textContent =
+      '@media (min-width:481px){html.talla-chat-open body{padding-right:400px;transition:padding .2s}}';
+    document.head.appendChild(page);
+    function watchOpen() {
+      var open = !!host.shadowRoot.querySelector('div[aria-hidden="false"]');
+      document.documentElement.classList.toggle('talla-chat-open', open);
+    }
+    new MutationObserver(watchOpen).observe(host.shadowRoot, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-hidden'] });
+    watchOpen();
     function measure() {
       var bar = document.querySelector('.stick');
       var h = bar && getComputedStyle(bar).display !== 'none' ? bar.getBoundingClientRect().height : 0;
