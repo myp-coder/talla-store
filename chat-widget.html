@@ -78,20 +78,21 @@
     host.shadowRoot.appendChild(st);
     var page = document.createElement('style');
     page.textContent =
-      '@media (min-width:481px){html.talla-chat-open body{padding-right:400px;transition:padding .2s}}';
+      '@media (min-width:481px){html.talla-chat-open body{padding-right:400px;transition:padding .2s}}' +
+      '@media (max-width:480px){html.talla-chat-open .stick{display:flex!important}}';
     document.head.appendChild(page);
-    function watchOpen() {
-      var open = !!host.shadowRoot.querySelector('div[aria-hidden="false"]');
-      document.documentElement.classList.toggle('talla-chat-open', open);
-    }
-    new MutationObserver(watchOpen).observe(host.shadowRoot, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-hidden'] });
-    watchOpen();
     function measure() {
       var bar = document.querySelector('.stick');
       var h = bar && getComputedStyle(bar).display !== 'none' ? bar.getBoundingClientRect().height : 0;
       host.style.setProperty('--talla-lift', Math.ceil(h) + 'px');
     }
-    measure();
+    function watchOpen() {
+      var open = !!host.shadowRoot.querySelector('div[aria-hidden="false"]');
+      document.documentElement.classList.toggle('talla-chat-open', open);
+      requestAnimationFrame(measure);              // the buy bar may have just appeared or gone
+    }
+    new MutationObserver(watchOpen).observe(host.shadowRoot, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-hidden'] });
+    watchOpen();
     window.addEventListener('resize', measure);
     if (window.ResizeObserver) {
       var bar = document.querySelector('.stick');
